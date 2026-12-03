@@ -1,46 +1,35 @@
-# The Alarm Clock's Funniest Excuse
+# The Alarm Clock's Funniest Excuse — remake entry
 
 [![make.fun](https://make.fun/badge/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3.svg)](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3)
 [![Rank](https://make.fun/badge/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3/rizalarkana77/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3-remake/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3)
 [![Reward](https://make.fun/badge/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3/rizalarkana77/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3-remake/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3)
 
-Entry for the [The Alarm Clock's Funniest Excuse](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3) competition on make.fun.
+A fresh take for the make.fun bounty
+[The Alarm Clock's Funniest Excuse](https://make.fun/bounty/u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3).
 
-## The excuse
+## What the clock says
 
 > Sorry I stayed silent at 6am. You unplugged me at midnight for 'ambience'.
 
-One line, 74 characters, in the alarm clock's own voice. This remake
-takes the opposite angle from a complaint: the clock opens with a polite
-apology, then produces its alibi. It did not fail at 6am — it was
-unplugged at midnight by an owner who wanted the room quiet, then blamed
-for the silence that followed. The scare-quoted "ambience" is the sting:
-the owner traded a wake-up call for mood lighting and kept the receipt.
+74 characters. The gag is an alibi, not a tantrum: the clock apologizes
+first, then points out that its silence was purchased the night before.
+Somebody wanted a quiet, moody bedroom at midnight and a punctual
+wake-up at six, and only one of those wishes can survive contact with a
+power cord. The quoted word does the heavy lifting — it turns a dead
+alarm into a lifestyle choice the owner made and then forgot.
 
-Why this line: the excuse format (sorry + specific time + specific cause)
-reads instantly, and the cause is the owner's own doing, which is the
-joke every alarm-clock owner recognizes. Different mechanism, different
-voice, different punchline from any snooze-button gag.
-
-## Verification
-
-```sh
-MAKEFUN_OUTPUT_DIR=output node main.ts   # writes and validates entry.txt
-cat output/entry.txt                      # exactly the line above, 74 bytes
-```
-
-## How it works
-
-`main.ts` (Node 22, stdlib only) writes the excuse to
-`$MAKEFUN_OUTPUT_DIR/entry.txt`, then validates the competition gate
-(UTF-8 text, 1-100 characters, plain printable ASCII, single line, not
-only whitespace, no leading/trailing whitespace) and reads the file back
-to verify it byte-for-byte.
+## Running it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=output node main.ts
+cat output/entry.txt
 ```
+
+The program checks the sentence against the entry gate before writing
+(length, printable ASCII, single line, trimmed), writes it to
+`entry.txt` with no trailing newline, reads the file back, and confirms
+the bytes match. Three consecutive runs produce identical output.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
